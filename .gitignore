@@ -40,3 +40,4 @@ openGauss-third_party/dependency/**/build/
 openGauss-third_party/dependency/**/install/
 openGauss-third_party/dependency/**/install_comm_dist/
 openGauss-third_party/dependency/**/tmp/
+lib/
