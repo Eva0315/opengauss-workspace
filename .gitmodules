@@ -1,0 +1,6 @@
+[submodule "openGauss-server"]
+	path = openGauss-server
+	url = https://github.com/Eva0315/openGauss-server.git
+[submodule "openGauss-third_party"]
+	path = openGauss-third_party
+	url = https://gitee.com/evaspace/openGauss-third_party.git
