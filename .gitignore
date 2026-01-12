@@ -1,0 +1,42 @@
+# ---- build/output artifacts (common) ----
+build/
+output/
+install/
+install_comm_dist/
+tmp/
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.exe
+
+# ---- logs / patches ----
+*.log
+*.tmp
+*.swp
+*.swo
+*.rej
+*.orig
+
+# ---- python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- IDE ----
+.vscode/
+.idea/
+
+# ---- OS ----
+.DS_Store
+
+# ---- openGauss third_party (usually huge) ----
+openGauss-third_party/output/
+openGauss-third_party/buildtools/python3/python-*/build/
+openGauss-third_party/dependency/**/openssl/
+openGauss-third_party/dependency/**/build/
+openGauss-third_party/dependency/**/install/
+openGauss-third_party/dependency/**/install_comm_dist/
+openGauss-third_party/dependency/**/tmp/
